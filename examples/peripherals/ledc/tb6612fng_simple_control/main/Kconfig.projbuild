@@ -1,0 +1,59 @@
+menu "Example Configuration"
+
+    config EXAMPLE_TB6612FNG_PWMA_GPIO
+        int "TB6612FNG PWMA GPIO"
+        default 19
+        range 0 63
+        help
+            GPIO connected to the TB6612FNG PWMA pin. This PWM output drives motor channel A.
+
+    config EXAMPLE_TB6612FNG_PWMB_GPIO
+        int "TB6612FNG PWMB GPIO"
+        default 18
+        range 0 63
+        help
+            GPIO connected to the TB6612FNG PWMB pin. This PWM output drives motor channel B.
+
+    config EXAMPLE_TB6612FNG_AIN1_GPIO
+        int "TB6612FNG AIN1 GPIO"
+        default 13
+        range 0 63
+        help
+            GPIO connected to the TB6612FNG AIN1 pin.
+
+    config EXAMPLE_TB6612FNG_AIN2_GPIO
+        int "TB6612FNG AIN2 GPIO"
+        default 14
+        range 0 63
+        help
+            GPIO connected to the TB6612FNG AIN2 pin.
+
+    config EXAMPLE_TB6612FNG_BIN1_GPIO
+        int "TB6612FNG BIN1 GPIO"
+        default 12
+        range 0 63
+        help
+            GPIO connected to the TB6612FNG BIN1 pin.
+
+    config EXAMPLE_TB6612FNG_BIN2_GPIO
+        int "TB6612FNG BIN2 GPIO"
+        default 27
+        range 0 63
+        help
+            GPIO connected to the TB6612FNG BIN2 pin.
+
+    config EXAMPLE_TB6612FNG_STBY_GPIO
+        int "TB6612FNG STBY GPIO"
+        default 33
+        range 0 63
+        help
+            GPIO connected to the TB6612FNG STBY pin.
+
+    config EXAMPLE_TB6612FNG_PWM_FREQUENCY_HZ
+        int "TB6612FNG PWM frequency (Hz)"
+        default 1000
+        range 1 40000
+        help
+            PWM frequency applied to PWMA and PWMB.
+
+endmenu
